@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+header {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+header h1 {
+  margin-bottom: 10px;
+}
+.catalog {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.catalog h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.card .product-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+.card h3 {
+  margin-bottom: 12px;
+}
+.card p {
+  color: #64748b;
+  min-height: 55px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+.card .price {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+.card button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover {
+  background-color: #1249c1;
+  transform: scale(1.05);
+}
+footer {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+@media (max-width: 900px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+  .catalog {
+    margin: 20px auto;
+  }
+}
