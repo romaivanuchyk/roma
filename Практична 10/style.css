@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* Шапка */
+
+.header {
+    background-color: #222;
+    padding: 20px 5%;
+}
+
+.header__container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.logo span {
+    color: #8b5cf6;
+}
+
+.navigation {
+    display: flex;
+    gap: 20px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Головний блок */
+
+.hero {
+    background-color: #ddd6fe;
+    padding: 70px 8%;
+}
+
+.hero__content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero__label {
+    color: #7040d0;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero__content > p {
+    margin-bottom: 20px;
+}
+
+.hero__button {
+    display: inline-block;
+    background-color: #7040d0;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+/* Каталог */
+
+.catalog {
+    max-width: 1200px;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading p {
+    color: #7040d0;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+/* Товари */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card__info {
+    padding: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.product-card__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-card__bottom span {
+    color: #7040d0;
+    font-weight: bold;
+}
+
+.product-card button {
+    background-color: #7040d0;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Про магазин */
+
+.about {
+    background-color: #ddd6fe;
+    text-align: center;
+    padding: 40px 8%;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.5;
+}
+
+/* Підвал */
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+}
+
+/* Планшети */
+
+@media (max-width: 900px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+
+/* Смартфони */
+
+@media (max-width: 600px) {
+    .header__container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .about {
+        padding: 30px 5%;
+    }
+}
