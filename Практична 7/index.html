@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <!-- Назва агенції і меню (Flexbox) -->
+    <header>
+        <h1 class="logo">Travel World</h1>
+        <nav class="menu">
+            <a href="#">Головна</a>
+            <a href="#tours">Напрямки</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="title">Популярні напрямки</h2>
+
+        <!-- Туристичні картки (CSS Grid) -->
+        <section class="tours" id="tours">
+
+            <div class="tour-card">
+                <h3>Італія</h3>
+                <p>Рим, Венеція та Флоренція: історія, архітектура й смачна кухня.</p>
+                <div class="card-bottom">
+                    <span class="price">від 500 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <h3>Франція</h3>
+                <p>Париж, Ейфелева вежа, Лувр та чудові замки долини Луари.</p>
+                <div class="card-bottom">
+                    <span class="price">від 600 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <h3>Іспанія</h3>
+                <p>Барселона, пляжі Коста-Брава та яскраві іспанські фестивалі.</p>
+                <div class="card-bottom">
+                    <span class="price">від 450 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <h3>Греція</h3>
+                <p>Афіни, острови Санторіні та Крит, лазурне море й білі будинки.</p>
+                <div class="card-bottom">
+                    <span class="price">від 400 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <h3>Туреччина</h3>
+                <p>Відпочинок все включено на узбережжі та екскурсії до Стамбула.</p>
+                <div class="card-bottom">
+                    <span class="price">від 350 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <h3>Єгипет</h3>
+                <p>Піраміди Гізи, Червоне море та дайвінг серед коралових рифів.</p>
+                <div class="card-bottom">
+                    <span class="price">від 300 €</span>
+                    <button>Детальніше</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Блок контактів -->
+        <section class="contacts" id="contacts">
+            <h2>Контакти</h2>
+            <p>Телефон: +380 12 345 67 89</p>
+            <p>Email: travel@travel.ua</p>
+            <p>Адреса: м. Київ, вул. Хрещатик, 10</p>
+        </section>
+    </main>
+
+</body>
+</html>
