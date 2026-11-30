@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* Шапка */
+
+.header {
+    background-color: #222;
+    color: white;
+    padding: 20px 5%;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 span {
+    color: #f0a43c;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Основний макет */
+
+.layout {
+    max-width: 1200px;
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas: "news sidebar";
+    gap: 20px;
+}
+
+.news-section {
+    grid-area: news;
+}
+
+.news-section > h2,
+.sidebar > h2 {
+    margin-bottom: 20px;
+}
+
+/* Сітка новин */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 220px;
+    gap: 15px;
+}
+
+.news-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.news-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.news-info {
+    padding: 12px;
+}
+
+.news-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.news-info p {
+    font-size: 14px;
+    color: #666;
+}
+
+.news-info span {
+    color: #e28b22;
+    font-size: 13px;
+}
+
+/* Головна новина */
+
+.featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.featured img {
+    height: 260px;
+}
+
+.featured h3 {
+    font-size: 23px;
+}
+
+/* Широка новина */
+
+.wide {
+    grid-column: span 2;
+}
+
+/* Бічна панель */
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.popular-item {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.popular-item h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.popular-item p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Підвал */
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+}
+
+/* Планшети */
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "news"
+            "sidebar";
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: auto;
+    }
+
+    .news-card {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .featured {
+        grid-column: span 2;
+    }
+
+    .wide {
+        grid-column: span 2;
+    }
+}
+
+/* Смартфони */
+
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card,
+    .featured,
+    .wide {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .featured img {
+        height: 180px;
+    }
+
+    .layout {
+        width: 92%;
+    }
+}
