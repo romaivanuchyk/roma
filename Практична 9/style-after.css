@@ -1,0 +1,123 @@
+:root {
+    --primary-color: #2563eb;
+    --background-color: #f2da04;
+    --text-color: #1e293b;
+    --spacing: 20px;
+    --card-radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+}
+
+.header {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.catalog {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: var(--spacing);
+}
+
+.catalog h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.catalog__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing);
+}
+
+.product {
+    background: white;
+    padding: 25px;
+    border-radius: var(--card-radius);
+    text-align: center;
+    box-shadow: 0 3px 10px #00000015;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #00000025;
+}
+
+.product--popular {
+    border: 2px solid var(--primary-color);
+}
+
+.product__icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.product__title {
+    margin-bottom: 12px;
+}
+
+.product__description {
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    min-height: 55px;
+}
+
+.product__price {
+    display: block;
+    color: var(--primary-color);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product__button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product__button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+.footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .catalog__list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .catalog__list {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog {
+        margin: 20px auto;
+    }
+}
